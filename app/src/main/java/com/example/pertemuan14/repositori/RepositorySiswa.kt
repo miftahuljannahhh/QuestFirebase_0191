@@ -1,7 +1,6 @@
 package com.example.pertemuan14.repositori
 
 import com.example.pertemuan14.modeldata.Siswa
-import com.google.firebase.firestore.DocumentSnapshot
 import com.google.firebase.firestore.FirebaseFirestore
 import kotlinx.coroutines.tasks.await
 
@@ -33,8 +32,7 @@ class FirebaseRepositorySiswa : RepositorySiswa {
     }
 
     override suspend fun postDataSiswa(siswa: Siswa) {
-        val docRef =
-            if (siswa.id == 0L) collection.document() else collection.document(siswa.id.toString())
+        val docRef = if (siswa.id == 0L) collection.document() else collection.document(siswa.id.toString())
         val data = hashMapOf(
             "id" to (siswa.id.takeIf { it != 0L } ?: docRef.id.hashCode()),
             "nama" to siswa.nama,
@@ -56,7 +54,7 @@ class FirebaseRepositorySiswa : RepositorySiswa {
                 )
             }
         } catch (e: Exception) {
-            println("Gagal baca data Siswa: ${e.message}")
+            println("Gagal baca data siswa : ${e.message}")
             null
         }
     }
@@ -80,4 +78,3 @@ class FirebaseRepositorySiswa : RepositorySiswa {
         collection.document(docId).delete().await()
     }
 }
-
