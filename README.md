@@ -7,26 +7,18 @@ Aplikasi Data Siswa menggunakan Jetpack Compose dan Firebase Firestore dengan op
 
 ## Screenshot
 
-### 1. Halaman Home (Read)
-![Home](screenshot/home.png)
+| Halaman Home (Read) | Form Tambah Siswa (Create) |
+|:---:|:---:|
+| <img src="screenshot/home.png" width="250"> | <img src="screenshot/entry.png" width="250"> |
 
-### 2. Form Tambah Siswa (Create)
-![Entry](screenshot/entry.png)
+| Data Berhasil Ditambahkan | Halaman Detail Siswa (Read) |
+|:---:|:---:|
+| <img src="screenshot/home_tambah.png" width="250"> | <img src="screenshot/detail.png" width="250"> |
 
-### 3. Data Berhasil Ditambahkan
-![Home setelah tambah](screenshot/home_tambah.png)
+| Form Edit Siswa (Update) | Data Berhasil Diedit |
+|:---:|:---:|
+| <img src="screenshot/edit.png" width="250"> | <img src="screenshot/home_edit.png" width="250"> |
 
-### 4. Halaman Detail Siswa (Read)
-![Detail](screenshot/detail.png)
-
-### 5. Form Edit Siswa (Update)
-![Edit](screenshot/edit.png)
-
-### 6. Data Berhasil Diedit
-![Home setelah edit](screenshot/home_edit.png)
-
-### 7. Konfirmasi Hapus Data (Delete)
-![Hapus](screenshot/hapus.png)
-
-### 8. Data Berhasil Dihapus
-![Home setelah hapus](screenshot/home_hapus.png)
+| Konfirmasi Hapus Data (Delete) | Data Berhasil Dihapus |
+|:---:|:---:|
+| <img src="screenshot/hapus.png" width="250"> | <img src="screenshot/home_hapus.png" width="250"> |
